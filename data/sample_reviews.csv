@@ -1,0 +1,26 @@
+text,expected_sentiment,category,domain
+"This restaurant is absolutely amazing! The food was fresh, delicious, and beautifully presented.",positive,restaurant,restaurant
+"Worst dining experience ever. Cold food, rude staff, and they overcharged us by $20.",negative,restaurant,restaurant
+"The pasta was decent but nothing special. Average place with okay service.",neutral,restaurant,restaurant
+"Oh great, another 45 minute wait for a table even with a reservation. Brilliant management!",sarcastic_negative,restaurant,restaurant
+"The sushi was incredible and the chef's special was a revelation. However, the noise level was unbearable and parking was a nightmare.",mixed,restaurant,restaurant
+"I absolutely love my new iPhone! The camera quality is stunning and the battery lasts all day.",positive,product,product
+"This laptop is the worst purchase I've made. It crashes constantly, the keyboard is terrible, and it overheats.",negative,product,product
+"The phone is okay for the price. Screen is nice but the camera could be better.",neutral,product,product
+"Oh wonderful, my brand new $1200 laptop just blue-screened for the third time today. Money well spent!",sarcastic_negative,product,product
+"Amazing build quality and display, but the software is buggy and customer support is completely useless.",mixed,product,product
+"Just had the best customer service experience! Sarah went above and beyond to resolve my issue quickly.",positive,service,general
+"Waited 3 hours on hold only to be transferred 4 times and still didn't get my issue resolved. Unacceptable.",negative,service,general
+"The support team was responsive enough. They fixed the issue but it took longer than expected.",neutral,service,general
+"Sure, I totally love explaining my problem to 5 different agents. What an efficient system!",sarcastic_negative,service,general
+"The online chat support was lightning fast and solved everything. But trying to reach them by phone? Good luck, you'll be waiting forever.",mixed,service,general
+"This movie is a masterpiece of storytelling! The acting, cinematography, and soundtrack are all phenomenal.",positive,entertainment,general
+"Two hours of my life I'll never get back. Predictable plot, wooden acting, and special effects from 2005.",negative,entertainment,general
+"It was an entertaining watch but I wouldn't say it's anything groundbreaking.",neutral,entertainment,general
+"What a fantastic use of a $200 million budget. Truly revolutionary to make the same superhero movie for the 47th time.",sarcastic_negative,entertainment,general
+"The first half was absolutely gripping with incredible tension. Then the second half fell apart completely with a nonsensical ending.",mixed,entertainment,general
+"I was skeptical at first, but this product has completely changed my morning routine. Highly recommend to everyone!",positive,product,product
+"Never again. The product broke after 2 days, the company refused a refund, and their return process is designed to frustrate you into giving up.",negative,product,product
+"Works as described. Not the cheapest option but does the job without any major complaints.",neutral,product,product
+"Yeah right, this 'premium quality' product started falling apart on day one. Totally worth the premium price!",sarcastic_negative,product,product
+"Excellent noise cancellation and comfortable for long wear. The sound quality for music is disappointing though, especially the bass.",mixed,product,product
